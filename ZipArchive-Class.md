@@ -6,7 +6,7 @@ Represents a package of compressed files in the zip archive format.
 
 ### Entries ( get )
 
-Type: [ZipArchiveEntry](https://github.com/raravel/zip-archive/wiki/ZipArchiveEntry-Class) Array<br>
+Type: [ZipArchiveEntry](https://github.com/raravel/libzip/wiki/ZipArchiveEntry-Class) Array<br>
 The collection of entries that are currently in the zip archive.
 
 ### Password ( get/set )
@@ -31,7 +31,7 @@ Zip file buffer.
 
 Retrieves a wrapper for the specified entry in the zip archive.
 
-Source: [zip-archive.ts:309](https://github.com/raravel/zip-archive/blob/master/src/zip-archive.ts#L309)
+Source: [libzip.ts:309](https://github.com/raravel/libzip/blob/master/src/libzip.ts#L309)
 
 #### Arguments
 |   Type   |   Name   |   Description   |   Necessary   |
@@ -40,7 +40,7 @@ Source: [zip-archive.ts:309](https://github.com/raravel/zip-archive/blob/master/
 
 #### Example
 ```javascript
-import { ZipFile, ZipArchive, ZIpArchiveEntry } from 'zip-archive';
+import { ZipFile, ZipArchive, ZIpArchiveEntry } from 'libzip';
 
 const archive: ZipArchive = ZipFile.Open('zip file.zip');
 const entry: ZipArchiveEntry = archive.GetEntry('entry name');
@@ -52,7 +52,7 @@ const entry: ZipArchiveEntry = archive.GetEntry('entry name');
 
 Creates an empty entry in the zip archive.
 
-Source: [zip-archive.ts:316](https://github.com/raravel/zip-archive/blob/master/src/zip-archive.ts#L316)
+Source: [libzip.ts:316](https://github.com/raravel/libzip/blob/master/src/libzip.ts#L316)
 
 #### Arguments
 |   Type   |   Name   |   Description   |   Necessary   |
@@ -61,7 +61,7 @@ Source: [zip-archive.ts:316](https://github.com/raravel/zip-archive/blob/master/
 
 #### Example
 ```javascript
-import { ZipFile, ZipArchive, ZIpArchiveEntry } from 'zip-archive';
+import { ZipFile, ZipArchive, ZIpArchiveEntry } from 'libzip';
 
 const archive: ZipArchive = ZipFile.Open('zip file.zip');
 const entry: ZipArchiveEntry = archive.CreateEntry('entry name');
@@ -73,7 +73,7 @@ const entry: ZipArchiveEntry = archive.CreateEntry('entry name');
 
 Extracts all the files in the specified zip archive to a directory on the file system.
 
-Source: [zip-archive.ts:339](https://github.com/raravel/zip-archive/blob/master/src/zip-archive.ts#L339)
+Source: [libzip.ts:339](https://github.com/raravel/libzip/blob/master/src/libzip.ts#L339)
 
 #### Arguments
 |   Type   |   Name   |   Description   |   Necessary   |
@@ -82,7 +82,7 @@ Source: [zip-archive.ts:339](https://github.com/raravel/zip-archive/blob/master/
 
 #### Example
 ```javascript
-import { ZipFile, ZipArchive } from 'zip-archive';
+import { ZipFile, ZipArchive } from 'libzip';
 
 const archive: ZipArchive = ZipFile.Open('zip file path.zip');
 archive.ExtractAll('./dst path');
@@ -95,7 +95,7 @@ archive.ExtractAll('./dst path');
 
 Just save zip file.
 
-Source: [zip-archive.ts:360](https://github.com/raravel/zip-archive/blob/master/src/zip-archive.ts#L360)
+Source: [libzip.ts:360](https://github.com/raravel/libzip/blob/master/src/libzip.ts#L360)
 
 #### Arguments
 |   Type   |   Name   |   Description   |   Necessary   |
@@ -103,7 +103,7 @@ Source: [zip-archive.ts:360](https://github.com/raravel/zip-archive/blob/master/
 
 #### Example
 ```javascript
-import { ZipFile, ZipArchive } from 'zip-archive';
+import { ZipFile, ZipArchive } from 'libzip';
 
 const archive: ZipArchive = ZipFile.Open('zip file path.zip');
 // save as
