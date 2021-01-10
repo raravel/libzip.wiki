@@ -120,7 +120,7 @@ fs.writeFileSync('file name', buf);
 
 Read the entry from the zip archive.
 
-Source: [zip-archive.ts:141](https://github.com/raravel/zip-archive/blob/master/src/zip-archive.ts#L141)
+Source: [zip-archive.ts:148](https://github.com/raravel/zip-archive/blob/master/src/zip-archive.ts#L148)
 
 #### Arguments
 |   Type   |   Name   |   Description   |   Necessary   |
