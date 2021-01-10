@@ -6,7 +6,7 @@ Represents a package of compressed files in the zip archive format.
 
 ### Entries ( get )
 
-Type: [ZipArchiveEntry]() Array<br>
+Type: [ZipArchiveEntry](https://github.com/raravel/zip-archive/wiki/ZipArchiveEntry-Class) Array<br>
 The collection of entries that are currently in the zip archive.
 
 ### Password ( get/set )
