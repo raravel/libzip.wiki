@@ -1,4 +1,4 @@
-Welcome to the zip-archive wiki!
+Welcome to the libzip wiki!
 
 
 ## Class
