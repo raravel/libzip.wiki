@@ -8,7 +8,7 @@ Provides static methods for creating, extracting, and opening zip archives.
 
 Creates a zip archive that contains the files and directories from the specified directory.
 
-Source: [zip-archive.ts:387](https://github.com/raravel/zip-archive/blob/master/src/zip-archive.ts#L387)
+Source: [libzip.ts:387](https://github.com/raravel/libzip/blob/master/src/libzip.ts#L387)
 
 #### Arguments
 |   Type   |   Name   |   Description   |   Necessary   |
@@ -19,7 +19,7 @@ Source: [zip-archive.ts:387](https://github.com/raravel/zip-archive/blob/master/
 
 #### Example
 ```javascript
-import { ZipFile } from 'zip-archive';
+import { ZipFile } from 'libzip';
 
 ZipFile.CreateFromDirectory('src path', 'dst path.zip');
 ```
@@ -30,7 +30,7 @@ ZipFile.CreateFromDirectory('src path', 'dst path.zip');
 
 Extracts all the files in the specified zip archive to a directory on the file system.
 
-Source: [zip-archive.ts:408](https://github.com/raravel/zip-archive/blob/master/src/zip-archive.ts#L408)
+Source: [libzip.ts:408](https://github.com/raravel/libzip/blob/master/src/libzip.ts#L408)
 
 #### Arguments
 |   Type   |   Name   |   Description   |   Necessary   |
@@ -41,7 +41,7 @@ Source: [zip-archive.ts:408](https://github.com/raravel/zip-archive/blob/master/
 
 #### Example
 ```javascript
-import { ZipFile } from 'zip-archive';
+import { ZipFile } from 'libzip';
 
 ZipFile.ExtractToDirectory('src path.zip', 'dst path');
 ```
@@ -52,7 +52,7 @@ ZipFile.ExtractToDirectory('src path.zip', 'dst path');
 
 Opens a zip archive at the specified path.
 
-Source: [zip-archive.ts:431](https://github.com/raravel/zip-archive/blob/master/src/zip-archive.ts#L431)
+Source: [libzip.ts:431](https://github.com/raravel/libzip/blob/master/src/libzip.ts#L431)
 
 #### Arguments
 |   Type   |   Name   |   Description   |   Necessary   |
@@ -61,7 +61,7 @@ Source: [zip-archive.ts:431](https://github.com/raravel/zip-archive/blob/master/
 
 #### Example
 ```javascript
-import { ZipFile, ZipArchive } from 'zip-archive';
+import { ZipFile, ZipArchive } from 'libzip';
 
 const archive: ZipArchive = ZipFile.Open('zip file path.zip');
 /* do something */
