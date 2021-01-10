@@ -61,7 +61,7 @@ Source: [zip-archive.ts:431](https://github.com/raravel/zip-archive/blob/master/
 
 #### Example
 ```javascript
-import { ZipFile } from 'zip-archive';
+import { ZipFile, ZipArchive } from 'zip-archive';
 
 const archive: ZipArchive = ZipFile.Open('zip file path.zip');
 /* do something */
