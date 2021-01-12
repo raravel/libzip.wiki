@@ -8,7 +8,7 @@ Provides static methods for creating, extracting, and opening zip archives.
 
 Creates a zip archive that contains the files and directories from the specified directory.
 
-Source: [libzip.ts:387](https://github.com/raravel/libzip/blob/master/src/libzip.ts#L387)
+Source: [libzip.ts:408](https://github.com/raravel/libzip/blob/master/src/libzip.ts#L408)
 
 #### Arguments
 |   Type   |   Name   |   Description   |   Necessary   |
@@ -30,7 +30,7 @@ ZipFile.CreateFromDirectory('src path', 'dst path.zip');
 
 Extracts all the files in the specified zip archive to a directory on the file system.
 
-Source: [libzip.ts:408](https://github.com/raravel/libzip/blob/master/src/libzip.ts#L408)
+Source: [libzip.ts:429](https://github.com/raravel/libzip/blob/master/src/libzip.ts#L429)
 
 #### Arguments
 |   Type   |   Name   |   Description   |   Necessary   |
@@ -52,7 +52,7 @@ ZipFile.ExtractToDirectory('src path.zip', 'dst path');
 
 Opens a zip archive at the specified path.
 
-Source: [libzip.ts:431](https://github.com/raravel/libzip/blob/master/src/libzip.ts#L431)
+Source: [libzip.ts:452](https://github.com/raravel/libzip/blob/master/src/libzip.ts#L452)
 
 #### Arguments
 |   Type   |   Name   |   Description   |   Necessary   |
