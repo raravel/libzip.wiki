@@ -31,7 +31,7 @@ Zip file buffer.
 
 Retrieves a wrapper for the specified entry in the zip archive.
 
-Source: [libzip.ts:309](https://github.com/raravel/libzip/blob/master/src/libzip.ts#L309)
+Source: [libzip.ts:326](https://github.com/raravel/libzip/blob/master/src/libzip.ts#L326)
 
 #### Arguments
 |   Type   |   Name   |   Description   |   Necessary   |
@@ -52,7 +52,7 @@ const entry: ZipArchiveEntry = archive.GetEntry('entry name');
 
 Creates an empty entry in the zip archive.
 
-Source: [libzip.ts:316](https://github.com/raravel/libzip/blob/master/src/libzip.ts#L316)
+Source: [libzip.ts:333](https://github.com/raravel/libzip/blob/master/src/libzip.ts#L333)
 
 #### Arguments
 |   Type   |   Name   |   Description   |   Necessary   |
@@ -73,7 +73,7 @@ const entry: ZipArchiveEntry = archive.CreateEntry('entry name');
 
 Extracts all the files in the specified zip archive to a directory on the file system.
 
-Source: [libzip.ts:339](https://github.com/raravel/libzip/blob/master/src/libzip.ts#L339)
+Source: [libzip.ts:360](https://github.com/raravel/libzip/blob/master/src/libzip.ts#L360)
 
 #### Arguments
 |   Type   |   Name   |   Description   |   Necessary   |
@@ -95,7 +95,7 @@ archive.ExtractAll('./dst path');
 
 Just save zip file.
 
-Source: [libzip.ts:360](https://github.com/raravel/libzip/blob/master/src/libzip.ts#L360)
+Source: [libzip.ts:381](https://github.com/raravel/libzip/blob/master/src/libzip.ts#L381)
 
 #### Arguments
 |   Type   |   Name   |   Description   |   Necessary   |
