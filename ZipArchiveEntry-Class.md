@@ -61,7 +61,7 @@ Gets the file name of the entry in the zip archive.
 
 Read & Initial LocalFileHeader structure of this entry.
 
-Source: [libzip.ts:127](https://github.com/raravel/libzip/blob/master/src/libzip.ts#L127)
+Source: [libzip.ts:141](https://github.com/raravel/libzip/blob/master/src/libzip.ts#L141)
 
 #### Arguments
 |   Type   |   Name   |   Description   |   Necessary   |
@@ -75,7 +75,7 @@ Source: [libzip.ts:127](https://github.com/raravel/libzip/blob/master/src/libzip
 
 Deletes the entry from the zip archive.
 
-Source: [libzip.ts:132](https://github.com/raravel/libzip/blob/master/src/libzip.ts#L132)
+Source: [libzip.ts:146](https://github.com/raravel/libzip/blob/master/src/libzip.ts#L146)
 
 #### Arguments
 |   Type   |   Name   |   Description   |   Necessary   |
@@ -97,7 +97,7 @@ archive.Save();
 
 Read the entry from the zip archive.
 
-Source: [libzip.ts:141](https://github.com/raravel/libzip/blob/master/src/libzip.ts#L141)
+Source: [libzip.ts:155](https://github.com/raravel/libzip/blob/master/src/libzip.ts#L155)
 
 #### Arguments
 |   Type   |   Name   |   Description   |   Necessary   |
@@ -120,7 +120,7 @@ fs.writeFileSync('file name', buf);
 
 Read the entry from the zip archive.
 
-Source: [libzip.ts:148](https://github.com/raravel/libzip/blob/master/src/libzip.ts#L148)
+Source: [libzip.ts:162](https://github.com/raravel/libzip/blob/master/src/libzip.ts#L162)
 
 #### Arguments
 |   Type   |   Name   |   Description   |   Necessary   |
@@ -143,7 +143,7 @@ entry.Write(buf);
 
 Extract the file in the specified zip archive to a file on the file system.
 
-Source: [libzip.ts:168](https://github.com/raravel/libzip/blob/master/src/libzip.ts#L168)
+Source: [libzip.ts:182](https://github.com/raravel/libzip/blob/master/src/libzip.ts#L182)
 
 #### Arguments
 |   Type   |   Name   |   Description   |   Necessary   |
